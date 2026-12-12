@@ -1,0 +1,44 @@
+{
+  "name": "keyart",
+  "version": "0.1.0",
+  "description": "Covers from a name. Give it the name of a project, a post or a person and get a finished banner or thumbnail as SVG, with the same result every time.",
+  "keywords": ["cover", "banner", "thumbnail", "og-image", "open-graph", "social-preview", "readme-banner", "placeholder", "generative", "deterministic", "svg", "react", "vue", "svelte", "web-component", "cli"],
+  "license": "MIT",
+  "author": "Akshit Tiwari (https://akshittiwari.cv)",
+  "homepage": "https://github.com/AkshitTiwarii/keyart#readme",
+  "repository": { "type": "git", "url": "git+https://github.com/AkshitTiwarii/keyart.git" },
+  "bugs": { "url": "https://github.com/AkshitTiwarii/keyart/issues" },
+  "type": "module",
+  "main": "./src/index.js",
+  "module": "./src/index.js",
+  "types": "./types/index.d.ts",
+  "exports": {
+    ".": { "types": "./types/index.d.ts", "default": "./src/index.js" },
+    "./react": { "types": "./types/react.d.ts", "default": "./src/react.js" },
+    "./vue": { "types": "./types/vue.d.ts", "default": "./src/vue.js" },
+    "./svelte": { "types": "./types/svelte.d.ts", "svelte": "./src/svelte/index.js", "default": "./src/svelte/index.js" },
+    "./element": { "types": "./types/element.d.ts", "default": "./src/element.js" },
+    "./server": { "types": "./types/server.d.ts", "default": "./src/server.js" },
+    "./package.json": "./package.json"
+  },
+  "bin": { "keyart": "bin/keyart.js" },
+  "files": ["src", "bin", "types", "api", "vercel.json", "docs", "FONTS.md"],
+  "sideEffects": true,
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "test": "node --test",
+    "types": "node tools/build-types.mjs"
+  },
+  "peerDependencies": {
+    "@resvg/resvg-js": ">=2",
+    "react": ">=17",
+    "svelte": ">=4",
+    "vue": ">=3"
+  },
+  "peerDependenciesMeta": {
+    "@resvg/resvg-js": { "optional": true },
+    "react": { "optional": true },
+    "svelte": { "optional": true },
+    "vue": { "optional": true }
+  }
+}
