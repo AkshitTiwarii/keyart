@@ -22,7 +22,7 @@
     "./package.json": "./package.json"
   },
   "bin": { "keyart": "bin/keyart.js" },
-  "files": ["src", "bin", "types", "api", "vercel.json", "docs", "FONTS.md"],
+  "files": ["src", "bin", "types", "docs", "FONTS.md"],
   "sideEffects": true,
   "engines": { "node": ">=18" },
   "scripts": {

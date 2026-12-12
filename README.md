@@ -102,7 +102,7 @@ createServer(toNodeListener(createHandler())).listen(3000);
 // http://localhost:3000/My%20Project.svg?size=banner&palette=midnight
 ```
 
-`createHandler()` returns a function that takes a web `Request` and returns a `Response`, so the same code runs on Vercel, Cloudflare Workers, Deno and Bun. This repository contains `api/index.js` and `vercel.json`, so it can be deployed to Vercel as it is. Once your server is live, use its address:
+`createHandler()` returns a function that takes a web `Request` and returns a `Response`, so the same code runs on Vercel, Cloudflare Workers, Deno and Bun. The GitHub repository contains `api/index.js` and `vercel.json`, so a copy of it can be deployed to Vercel as it is. Those two files are not part of the npm package. Once your server is live, use its address:
 
 ```md
 ![My Project](https://your-keyart-server.example/My%20Project.svg?size=banner)
