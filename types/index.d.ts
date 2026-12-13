@@ -55,7 +55,7 @@ export default keyart;
 export function describe(name: string, options?: KeyartOptions): Plan;
 /** Turns an SVG string into a data URI for an img tag or a CSS background. */
 export function toDataUri(svg: string): string;
-/** Builds the address of a cover on a server that runs keyart/server. */
+/** Builds the address of a cover on a server that runs @akshittiwari/keyart/server. */
 export function coverUrl(base: string, name: string, options?: KeyartOptions, ext?: 'svg' | 'png'): string;
 /** Reads cover options from URLSearchParams or a plain object of strings. */
 export function parseQuery(params: URLSearchParams | Record<string, string | undefined>): KeyartOptions;

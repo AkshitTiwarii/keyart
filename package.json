@@ -1,5 +1,5 @@
 {
-  "name": "keyart",
+  "name": "@akshittiwari/keyart",
   "version": "0.1.0",
   "description": "Covers from a name. Give it the name of a project, a post or a person and get a finished banner or thumbnail as SVG, with the same result every time.",
   "keywords": ["cover", "banner", "thumbnail", "og-image", "open-graph", "social-preview", "readme-banner", "placeholder", "generative", "deterministic", "svg", "react", "vue", "svelte", "web-component", "cli"],
@@ -40,5 +40,6 @@
     "react": { "optional": true },
     "svelte": { "optional": true },
     "vue": { "optional": true }
-  }
+  },
+  "publishConfig": { "access": "public" }
 }

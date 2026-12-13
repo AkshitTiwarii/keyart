@@ -18,11 +18,11 @@
 Keyart draws a finished cover from a name. Give it the name of a project, a post or a person and it returns a banner or thumbnail as an SVG string, and the same name always gives the same cover.
 
 ```sh
-npm install keyart
+npm install @akshittiwari/keyart
 ```
 
 ```js
-import keyart from 'keyart';
+import keyart from '@akshittiwari/keyart';
 
 const svg = keyart('Winter release notes', {
   size: 'og',
@@ -68,7 +68,7 @@ Most projects, posts and profiles need an image before anyone has time to design
 The same options are props. Each component renders an `<img>` by default and an inline `<svg>` when you add the `inline` prop.
 
 ```jsx
-import { Keyart } from 'keyart/react';
+import { Keyart } from '@akshittiwari/keyart/react';
 
 export function PostCard({ post }) {
   return <Keyart name={post.title} size="card" />;
@@ -77,7 +77,7 @@ export function PostCard({ post }) {
 
 ```vue
 <script setup>
-import { Keyart } from 'keyart/vue';
+import { Keyart } from '@akshittiwari/keyart/vue';
 </script>
 
 <template>
@@ -87,7 +87,7 @@ import { Keyart } from 'keyart/vue';
 
 ```svelte
 <script>
-  import { Keyart } from 'keyart/svelte';
+  import { Keyart } from '@akshittiwari/keyart/svelte';
 </script>
 
 <Keyart name="My Project" size="banner" />
@@ -97,7 +97,7 @@ import { Keyart } from 'keyart/vue';
 
 ```html
 <script type="module">
-  import 'keyart/element';
+  import '@akshittiwari/keyart/element';
 </script>
 
 <key-art name="My Project" size="banner" palette="midnight"></key-art>
@@ -111,7 +111,7 @@ A README or an Open Graph tag needs an address, and an address needs a server. K
 
 ```js
 import { createServer } from 'node:http';
-import { createHandler, toNodeListener } from 'keyart/server';
+import { createHandler, toNodeListener } from '@akshittiwari/keyart/server';
 
 createServer(toNodeListener(createHandler())).listen(3000);
 // http://localhost:3000/My%20Project.svg?size=banner&palette=midnight
@@ -132,13 +132,13 @@ createServer(toNodeListener(createHandler())).listen(3000);
 ## Command line
 
 ```sh
-npx keyart "My Project" --size banner --palette midnight -o banner.svg
-npx keyart "My Project" -o cover.png
-npx keyart "My Project" --all covers/
-npx keyart --list styles
+npx @akshittiwari/keyart "My Project" --size banner --palette midnight -o banner.svg
+npx @akshittiwari/keyart "My Project" -o cover.png
+npx @akshittiwari/keyart "My Project" --all covers/
+npx @akshittiwari/keyart --list styles
 ```
 
-A file name that ends in `.png` writes a PNG, which needs `@resvg/resvg-js`. `--all` writes one cover for every size preset. Run `npx keyart --help` for every flag.
+A file name that ends in `.png` writes a PNG, which needs `@resvg/resvg-js`. `--all` writes one cover for every size preset. Run `npx @akshittiwari/keyart --help` for every flag.
 
 ## Styles
 

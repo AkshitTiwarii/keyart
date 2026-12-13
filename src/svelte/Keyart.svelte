@@ -1,7 +1,7 @@
 <script>
   // Keyart for Svelte 4 and 5.
   //
-  //   import { Keyart } from 'keyart/svelte';
+  //   import { Keyart } from '@akshittiwari/keyart/svelte';
   //   <Keyart name="My Project" size="banner" class="cover" />
   //
   // Renders an <img> by default and an inline <svg> with the `inline` prop.

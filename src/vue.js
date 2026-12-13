@@ -1,6 +1,6 @@
 // Keyart for Vue 3.
 //
-//   import { Keyart } from 'keyart/vue';
+//   import { Keyart } from '@akshittiwari/keyart/vue';
 //   <Keyart name="My Project" size="banner" class="cover" />
 //
 // Renders an <img> by default and an inline <svg> with the `inline` prop.

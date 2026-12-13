@@ -1,6 +1,6 @@
 // Keyart for React.
 //
-//   import { Keyart } from 'keyart/react';
+//   import { Keyart } from '@akshittiwari/keyart/react';
 //   <Keyart name="My Project" size="banner" className="cover" />
 //
 // Renders an <img> by default and an inline <svg> with the `inline` prop.
