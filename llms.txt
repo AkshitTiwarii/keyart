@@ -1,0 +1,53 @@
+# @akshittiwari/keyart
+
+> Generate a repeatable SVG cover from a title.
+
+Zero direct runtime dependencies. Peers: @resvg/resvg-js >=2 (optional), react >=17 (optional), svelte >=4 (optional), vue >=3 (optional).
+
+Vanilla JavaScript / HTML. Use the DOM API after mount in React, Vue or Svelte. Entry points: @akshittiwari/keyart/react, @akshittiwari/keyart/vue, @akshittiwari/keyart/svelte, @akshittiwari/keyart/element, @akshittiwari/keyart/server.
+
+## Install
+
+```sh
+npm install @akshittiwari/keyart
+```
+
+## Quick start
+
+```js
+import keyart from '@akshittiwari/keyart';
+const svg = keyart('Winter release notes', { size: 'og' });
+console.log(svg);
+```
+
+## API
+
+```ts
+export function keyart(name: string, options?: KeyartOptions): string;
+export interface KeyartOptions {
+  variant?: StyleId | (string & {});
+  palette?: PaletteId | (string & {}) | string[] | PaletteColors;
+  size?: SizeId | (string & {}) | [number, number];
+  width?: number;
+  height?: number;
+  title?: string;
+  subtitle?: string;
+  kicker?: string;
+  layout?: LayoutId | (string & {});
+  font?: FontId | (string & {});
+  remix?: number;
+  animate?: boolean;
+  grain?: boolean;
+  text?: boolean;
+  caps?: boolean;
+  radius?: number;
+}
+```
+
+See ./types/index.d.ts for referenced types and overloads.
+
+## Links
+
+- [Playground and docs](https://keyart.akshittiwari.cv)
+- [GitHub](https://github.com/AkshitTiwarii/keyart)
+- [Akshit Tiwari](https://akshittiwari.cv)

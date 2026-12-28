@@ -1,6 +1,6 @@
 // The <key-art> custom element.
 //
-//   <script type="module">import 'keyart/element';</script>
+//   <script type="module">import '@akshittiwari/keyart/element';</script>
 //   <key-art name="My Project" size="banner"></key-art>
 //
 // Every option is an attribute. The cover is drawn into a shadow root, takes

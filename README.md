@@ -1,13 +1,23 @@
-<p align="center">
-  <img src=".github/assets/banner.svg" alt="Keyart. Covers from a name." width="100%">
-</p>
+[![npm](https://img.shields.io/npm/v/@akshittiwari/keyart?style=flat-square)](https://www.npmjs.com/package/@akshittiwari/keyart) [![Weekly downloads](https://img.shields.io/npm/dw/@akshittiwari/keyart?style=flat-square)](https://www.npmjs.com/package/@akshittiwari/keyart) [![Bundle size](https://img.shields.io/bundlephobia/minzip/@akshittiwari/keyart?style=flat-square)](https://bundlephobia.com/package/@akshittiwari/keyart) [![Direct dependencies](https://img.shields.io/badge/dependencies-0-238636?style=flat-square)](https://www.npmjs.com/package/@akshittiwari/keyart?activeTab=dependencies) [![License](https://img.shields.io/badge/license-MIT-blue?style=flat-square)](https://github.com/AkshitTiwarii/keyart/blob/main/LICENSE) [![GitHub stars](https://img.shields.io/github/stars/AkshitTiwarii/keyart?style=flat-square)](https://github.com/AkshitTiwarii/keyart/stargazers)
+
+# Keyart
+
+Generate a repeatable SVG cover from a title.
+
+**[Try the live playground](https://keyart.akshittiwari.cv)** · [Akshit Tiwari](https://akshittiwari.cv)
+
+```sh
+npm install @akshittiwari/keyart
+```
+
+```js
+import keyart from '@akshittiwari/keyart';
+const svg = keyart('Winter release notes', { size: 'og' });
+console.log(svg);
+```
 
 <p align="center">
-  <a href="https://github.com/AkshitTiwarii/keyart/blob/main/package.json"><img alt="zero dependencies" src="https://img.shields.io/badge/dependencies-0-ff7a45?style=flat-square&labelColor=121211"></a>
-  <a href="https://github.com/AkshitTiwarii/keyart/tree/main/types"><img alt="TypeScript types included" src="https://img.shields.io/badge/types-included-ff7a45?style=flat-square&labelColor=121211&logo=typescript&logoColor=white"></a>
-  <a href="https://github.com/AkshitTiwarii/keyart/blob/main/LICENSE"><img alt="MIT licence" src="https://img.shields.io/github/license/AkshitTiwarii/keyart?style=flat-square&labelColor=121211&color=ff7a45"></a>
-  <a href="https://github.com/AkshitTiwarii/keyart/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/AkshitTiwarii/keyart?style=flat-square&labelColor=121211&color=ff7a45&logo=github&logoColor=white"></a>
-  <a href="https://github.com/sponsors/AkshitTiwarii"><img alt="Sponsor on GitHub" src="https://img.shields.io/badge/sponsor-%E2%99%A5-ff7a45?style=flat-square&labelColor=121211&logo=githubsponsors&logoColor=white"></a>
+  <img src="https://raw.githubusercontent.com/AkshitTiwarii/keyart/main/.github/assets/banner.svg" alt="Keyart. Covers from a name." width="100%">
 </p>
 
 <p align="center">
@@ -227,3 +237,11 @@ If Keyart saves you from designing one more cover, you can support the work by [
 ## Licence
 
 Keyart is released under the MIT licence. The bundled typefaces are licensed under the SIL Open Font License, and [FONTS.md](FONTS.md) lists their authors.
+
+## More Open-Source Libraries by Akshit Tiwari
+
+[Pocket Worlds](https://pocketworld.akshittiwari.cv) · [Presence](https://presence.akshittiwari.cv) · [Blinkkin](https://blinkkin.akshittiwari.cv) · [Doodlekit](https://doodlekit.akshittiwari.cv)  
+[Chartcoal](https://chartcoal.akshittiwari.cv) · [Decoupage](https://decoupage.akshittiwari.cv) · [Holofoil](https://holofoil.akshittiwari.cv) · [Lunetta](https://lunetta.akshittiwari.cv)  
+[Partenza](https://partenza.akshittiwari.cv) · [Penned](https://penned.akshittiwari.cv) · [Toran](https://toran.akshittiwari.cv)
+
+[Explore the collection](https://akshittiwari.cv) · If this saved you time, drop a [⭐ on GitHub](https://github.com/AkshitTiwarii/keyart) or follow [@akshittiwarii](https://x.com/akshittiwarii).

@@ -48,7 +48,10 @@ export interface SizeInfo { id: SizeId; name: string; w: number; h: number; note
 export interface LayoutInfo { id: LayoutId; name: string; ax: number; ay: number; }
 export interface FontInfo { id: FontId; name: string; }
 
-/** Draws a cover for a name and returns it as an SVG string. The same input always gives the same output. */
+/** Draws a cover for a name and returns it as an SVG string. The same input always gives the same output.
+ * @see https://akshittiwari.cv
+ * @author Akshit Tiwari
+ */
 export function keyart(name: string, options?: KeyartOptions): string;
 export default keyart;
 /** Works out every choice for a cover without drawing it. */

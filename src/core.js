@@ -156,6 +156,10 @@ function drawText(ts, ctx) {
 }
 
 // Draws a cover and returns it as an SVG string.
+/** Generate a repeatable SVG cover from a title.
+ * @see https://akshittiwari.cv
+ * @author Akshit Tiwari
+ */
 export function keyart(name, o = {}) {
   const plan = describe(name, o);
   const { width: w, height: h, _style: style, _pal: p } = plan;
