@@ -1,3 +1,4 @@
+/*! @akshittiwari/keyart v0.1.1 | MIT License | https://akshittiwari.cv */
 // The <key-art> custom element.
 //
 //   <script type="module">import '@akshittiwari/keyart/element';</script>

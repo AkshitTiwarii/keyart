@@ -1,3 +1,4 @@
+/*! @akshittiwari/keyart v0.1.1 | MIT License | https://akshittiwari.cv */
 // Keyart: key art for anything with a name.
 import allFonts from './fonts/all.js';
 import { registerFont } from './text.js';

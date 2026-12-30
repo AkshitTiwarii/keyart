@@ -1,3 +1,4 @@
+/*! @akshittiwari/keyart v0.1.1 | MIT License | https://akshittiwari.cv */
 // The image link. A cover becomes an address such as
 //
 //   https://covers.example.com/My%20Project.svg?size=banner&palette=midnight

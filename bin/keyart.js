@@ -1,4 +1,5 @@
 #!/usr/bin/env node
+/*! @akshittiwari/keyart v0.1.1 | MIT License | https://akshittiwari.cv */
 // The keyart command line tool.
 //
 //   keyart "My Project" -o cover.svg

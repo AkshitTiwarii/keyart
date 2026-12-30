@@ -19,9 +19,9 @@
   "author": {
     "name": "Akshit Tiwari",
     "email": "akshittiwari29@gmail.com",
-    "url": "https://akshittiwari.cv"
+    "url": "https://akshittiwari.cv/libraries/keyart"
   },
-  "homepage": "https://keyart.akshittiwari.cv",
+  "homepage": "https://akshittiwari.cv/libraries/keyart",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/AkshitTiwarii/keyart.git"
@@ -59,7 +59,11 @@
       "types": "./types/server.d.ts",
       "default": "./src/server.js"
     },
-    "./package.json": "./package.json"
+    "./package.json": "./package.json",
+    "./credit": {
+      "types": "./credit.d.mts",
+      "default": "./credit.mjs"
+    }
   },
   "bin": {
     "keyart": "bin/keyart.js"
@@ -72,7 +76,9 @@
     "FONTS.md",
     "README.md",
     "LICENSE",
-    "llms.txt"
+    "llms.txt",
+    "credit.mjs",
+    "credit.d.mts"
   ],
   "sideEffects": true,
   "engines": {
@@ -112,7 +118,7 @@
     },
     {
       "type": "individual",
-      "url": "https://akshittiwari.cv"
+      "url": "https://akshittiwari.cv/libraries/keyart"
     }
   ]
 }

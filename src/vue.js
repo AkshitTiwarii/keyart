@@ -1,3 +1,4 @@
+/*! @akshittiwari/keyart v0.1.1 | MIT License | https://akshittiwari.cv */
 // Keyart for Vue 3.
 //
 //   import { Keyart } from '@akshittiwari/keyart/vue';

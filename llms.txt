@@ -51,3 +51,5 @@ See ./types/index.d.ts for referenced types and overloads.
 - [Playground and docs](https://keyart.akshittiwari.cv)
 - [GitHub](https://github.com/AkshitTiwarii/keyart)
 - [Akshit Tiwari](https://akshittiwari.cv)
+
+[Canonical documentation](https://akshittiwari.cv/libraries/keyart) · [Community showcase](https://akshittiwari.cv/showcase)
